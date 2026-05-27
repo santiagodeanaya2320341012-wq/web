@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight: 300;
+    font-display: block;
+}
+
+
+body{
+    background: rgba(153, 147, 83, 0.448);
+}
+
+
+header{
+    width: 100%;
+    margin: 10px auto;
+
+    background-color: #8c4d0dd2;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    padding: 15px 35px;
+}
+
+
+.logo{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: monospace;
+}
+
+
+nav a{
+    color: rgb(255, 255, 255);
+    text-decoration: solid;
+
+    margin-left: 20px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #000000;
+}
+
+
+.titulo{
+    text-align: center;
+    margin-top: 35px;
+}
+
+.titulo h1{
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.titulo p{
+    font-size: 25px;
+    color: gray;
+}
+
+
+.contenido{
+    width: 75%;
+    margin: 40px auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 45px;
+}
+
+.contenido img{
+    width: 500px;
+
+    border-radius: 15px;
+
+    margin-bottom: 50px;
+}
+
+.contenido h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contenido p{
+    font-size: 17px;
+    line-height: 2.0;
+
+    margin-bottom: 21px;
+}
+footer{
+    background-color:#8c4d0dd2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
